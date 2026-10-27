@@ -38,9 +38,7 @@ typedef enum {
     GAIT_STAND = 0,
     GAIT_TROT,
     GAIT_PACE,
-    GAIT_BOUND,
     GAIT_WALK,
-    GAIT_JUMP,
     GAIT_CHECK
 } GaitMode;
 
@@ -58,7 +56,6 @@ static inline float constrainValue(float amt, float low, float high) {
 GaitPhaseState gaitGenerator(uint8_t select, uint8_t height, int8_t stride, float t);
 void gaitTrot(float t, uint8_t height, int8_t stride);
 void gaitPace(float t, uint8_t height, int8_t stride);
-void gaitBound(float t, uint8_t height, int8_t stride);
 void gaitStand(void);
 void gaitModeSelect(GaitMode mode, float t, uint8_t height, int8_t stride);
 

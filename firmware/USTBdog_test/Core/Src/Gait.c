@@ -172,54 +172,6 @@ void gaitPace(float t, uint8_t height, int8_t stride)
 }
 
 /**
-  * @brief  跳跃步态 (Bound)
-  */
-void gaitBound(float t, uint8_t height, int8_t stride)
-{
-    GaitPhaseState phaseState;
-    FootPosition rawPos;
-    
-    if (t <= TS * FAI) {
-        phaseState = gaitGenerator(0, height, stride, t);
-        
-        rawPos.x = phaseState.xSwing + X_ZERO;
-        rawPos.y = phaseState.ySwing;
-        g_footPositions[0] = clampFootPos(rawPos);
-        
-        rawPos.x = phaseState.xSwing + X_ZERO;
-        rawPos.y = phaseState.ySwing;
-        g_footPositions[1] = clampFootPos(rawPos);
-        
-        rawPos.x = phaseState.xSupport - X_ZERO;
-        rawPos.y = phaseState.ySupport;
-        g_footPositions[2] = clampFootPos(rawPos);
-        
-        rawPos.x = phaseState.xSupport - X_ZERO;
-        rawPos.y = phaseState.ySupport;
-        g_footPositions[3] = clampFootPos(rawPos);
-    } 
-    else if (t > TS * FAI && t <= TS) {
-        phaseState = gaitGenerator(1, height, stride, t);
-        
-        rawPos.x = phaseState.xSupport + X_ZERO;
-        rawPos.y = phaseState.ySupport;
-        g_footPositions[0] = clampFootPos(rawPos);
-        
-        rawPos.x = phaseState.xSupport + X_ZERO;
-        rawPos.y = phaseState.ySupport;
-        g_footPositions[1] = clampFootPos(rawPos);
-        
-        rawPos.x = phaseState.xSwing - X_ZERO;
-        rawPos.y = phaseState.ySwing;
-        g_footPositions[2] = clampFootPos(rawPos);
-        
-        rawPos.x = phaseState.xSwing - X_ZERO;
-        rawPos.y = phaseState.ySwing;
-        g_footPositions[3] = clampFootPos(rawPos);
-    }
-}
-
-/**
   * @brief  站立姿态
   */
 void gaitStand(void)
@@ -252,9 +204,6 @@ void gaitModeSelect(GaitMode mode, float t, uint8_t height, int8_t stride)
             break;
         case GAIT_PACE:
             gaitPace(t, height, stride);
-            break;
-        case GAIT_BOUND:
-            gaitBound(t, height, stride);
             break;
         case GAIT_STAND:
         default:

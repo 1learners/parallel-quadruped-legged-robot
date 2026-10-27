@@ -7,7 +7,7 @@ A four-legged wheel-leg robot project combining a parallel leg mechanism with em
 ## Project highlights
 
 - STM32F407IGTx firmware project for Keil MDK-ARM.
-- Gait generation modules for trot, pace, bound, and standing modes.
+- Gait generation modules for trot, pace, and standing modes.
 - Inverse-kinematics and robot gait-control modules.
 - CAN and serial communication code for motor control and debugging.
 - Mechanical part files in SolidWorks and 3MF formats, plus linkage and control-architecture diagrams.
@@ -47,7 +47,7 @@ Third-party STM32/CMSIS notices included with the firmware are retained. No reus
 ## 项目内容
 
 - 面向 STM32F407IGTx 的 Keil MDK-ARM 工程。
-- 包含小跑、踱步、跳跃步态及站立模式的步态生成模块。
+- 包含小跑、踱步及站立模式的步态生成模块。
 - 包含逆运动学、机器人步态控制、CAN 电机通信和串口调试相关代码。
 - 包含 SolidWorks 零件文件、3MF 打印模型及机构/控制示意图。
 
