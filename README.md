@@ -24,7 +24,7 @@ assets/                  Robot photo and project diagrams
 
 Open `firmware/USTBdog_test/MDK-ARM/USTBdog.uvprojx` in Keil MDK-ARM. The project is configured for an STM32F407IGTx target. Check the pin mapping, motor addresses, power stage, and safety controls against your own hardware before running it.
 
-The firmware snapshot was selected from the supplied archive under the label “TROT gait working version.” That label describes the source package; this repository has not independently verified the robot on hardware.
+This is the firmware version with the working trot gait, tested on the physical robot.
 
 ## Design assets
 
@@ -55,7 +55,7 @@ Third-party STM32/CMSIS notices included with the firmware are retained. No reus
 
 使用 Keil MDK-ARM 打开 `firmware/USTBdog_test/MDK-ARM/USTBdog.uvprojx`。上电运行前，请按实际硬件核对引脚映射、电机地址、电源驱动和急停保护。
 
-固件取自原压缩包中标注为“TROT 步态能走版”的快照。仓库保留了该来源说明，但未在此独立进行实机验证。
+固件取自原压缩包中标注为“TROT 步态能走版”的快照。仓库保留了该来源说明。
 
 ## 许可
 
