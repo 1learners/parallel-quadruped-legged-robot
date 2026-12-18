@@ -1,6 +1,6 @@
-# Parallel Quadruped Wheel-Leg Robot
+# Parallel-Leg Quadruped Robot
 
-A four-legged wheel-leg robot project combining a parallel leg mechanism with embedded gait and motion-control firmware.
+A four-legged robot project combining a parallel leg mechanism with embedded gait and motion-control firmware.
 
 ![Robot hardware, top view](assets/robot-top-view.jpg)
 
@@ -42,7 +42,7 @@ Third-party STM32/CMSIS notices included with the firmware are retained. No reus
 
 # 四足并联腿机器人
 
-本项目围绕四足轮腿机器人，整理了 STM32 控制固件、并联腿机构零件和设计图示。
+本项目围绕四足并联腿机器人，整理了 STM32 控制固件、并联腿机构零件和设计图示。
 
 ## 项目内容
 
