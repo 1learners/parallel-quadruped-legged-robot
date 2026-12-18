@@ -40,7 +40,7 @@ Third-party STM32/CMSIS notices included with the firmware are retained. No reus
 
 ---
 
-# 四足并联轮腿机器人
+# 四足并联腿机器人
 
 本项目围绕四足轮腿机器人，整理了 STM32 控制固件、并联腿机构零件和设计图示。
 
