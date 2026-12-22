@@ -4,6 +4,8 @@ A four-legged robot project combining a parallel leg mechanism with embedded gai
 
 ![Robot hardware, top view](assets/robot-top-view.jpg)
 
+https://github.com/user-attachments/assets/75ee987e-58e7-4628-b93b-f971d869dcfb
+
 ## Project highlights
 
 - STM32F407IGTx firmware project for Keil MDK-ARM.
